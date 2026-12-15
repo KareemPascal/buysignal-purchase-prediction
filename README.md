@@ -46,4 +46,4 @@ Shoppers Purchasing Intention Dataset*. CC BY 4.0, included in `data/`.
 
 ## Licence
 
-Code © Kareem Zakaria, All Rights Reserved (see [LICENSE](LICENSE)).
+Code © Kareem Pascal, All Rights Reserved (see [LICENSE](LICENSE)).
