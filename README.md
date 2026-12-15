@@ -1,4 +1,4 @@
-# Online Shoppers Purchase Prediction: a leak-free pipeline
+# BuySignal: Leak-Free Purchase-Intent Prediction
 
 Predicts whether a web session ends in a purchase (UCI *Online Shoppers
 Purchasing Intention*, 12,205 sessions after de-duplication, 15.6% buyers).
